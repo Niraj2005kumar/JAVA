@@ -15,6 +15,7 @@ class Tax {
         else if (inc>10000 && inc <=50000)
         {
             tax = inc*0.5/100;
+           
             System.out.print("Your tax is " + tax);
 
         }
